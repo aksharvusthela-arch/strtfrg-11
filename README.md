@@ -1,4 +1,4 @@
-# strtfrg-11\
+
 ⚖️ Integral-Based Access Agreement
 Welcome to the Restricted Access Program
 IMPORTANT NOTICE: READ THIS DOCUMENT IN ITS ENTIRETY BEFORE ATTEMPTING TO USE THIS SOFTWARE.
