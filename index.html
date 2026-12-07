@@ -25,7 +25,7 @@
     h1{font-family:Manrope,sans-serif;font-size:clamp(52px,9.3vw,128px);line-height:.94;letter-spacing:-.065em;margin:0;font-weight:800;text-shadow:0 8px 38px rgba(0,0,0,.24)}
     .tagline{font-size:clamp(18px,2.4vw,30px);font-weight:500;font-style:italic;margin:30px 0 0;color:#f0f4fa;letter-spacing:-.025em}
     .hero-cta{display:flex;gap:13px;margin-top:42px;flex-wrap:wrap;justify-content:center}.hero-cta .pill{padding:16px 25px}.outline{background:rgba(255,255,255,.08);color:white;border:1px solid rgba(255,255,255,.58);backdrop-filter:blur(8px)}.outline:hover{background:rgba(255,255,255,.18)}
-    section.content{padding:110px max(7vw,24px);background:#d9dde2;color:#17202b}.section-inner{max-width:1180px;margin:auto}.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:#315d9b}.intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-top:22px}.intro h2{font:800 clamp(36px,5vw,66px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:0}.intro p{font-size:16px;line-height:1.8;color:#46515e;margin:0;max-width:520px}.about-figure{margin:0}.about-image{width:100%;height:340px;object-fit:cover;display:block;border-radius:4px;box-shadow:0 18px 40px rgba(22,34,49,.16)}.about-caption{margin:16px 0 0;color:#46515e;font-size:15px;line-height:1.6}
+    section.content{padding:110px max(7vw,24px);background:#d9dde2;color:#17202b}.section-inner{max-width:1180px;margin:auto}.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:#315d9b}.intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-top:22px}.intro-copy{text-align:center}.intro h2{font:800 clamp(36px,5vw,66px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:0 0 28px}.intro p{font-size:clamp(17px,1.35vw,21px);line-height:1.8;color:#46515e;margin:0 auto;max-width:620px}.about-figure{margin:0}.about-image{width:100%;height:340px;object-fit:cover;display:block;border-radius:4px;box-shadow:0 18px 40px rgba(22,34,49,.16)}.about-caption{margin:16px 0 0;color:#46515e;font-size:15px;line-height:1.6}
     .band{padding:82px max(7vw,24px);background:linear-gradient(110deg,#0b1728,#17345b);color:white}.band-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:32px}.band h2{font:800 clamp(30px,4vw,52px)/1.05 Manrope,sans-serif;letter-spacing:-.05em;margin:0}.band p{color:#c1ccdc;line-height:1.7;max-width:500px;margin:14px 0 0}.band-actions{display:flex;gap:12px;flex-wrap:wrap}.band-actions .pill.secondary{background:rgba(255,255,255,.1);color:white;border:1px solid rgba(255,255,255,.45)}.community-links{display:flex;gap:20px;flex-wrap:wrap}.community-links a{color:#d5e2f3;font-weight:700}.community-links a:hover{color:white;text-decoration:underline}
     footer{padding:32px max(7vw,24px);background:#050c16;color:#aeb9c8}.footer-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px}.footer-logo{width:132px;height:38px;object-fit:contain;object-position:left center;filter:grayscale(1) brightness(0) invert(1)}
     @media(max-width:900px){.navlinks{gap:16px}.actions .pill:first-child{display:none}.nav{padding:18px 24px}.intro{grid-template-columns:1fr;gap:24px}}
@@ -54,8 +54,14 @@
       <div class="section-inner">
         <div class="kicker">Who we are</div>
         <div class="intro" id="projects">
-          <h2>Ardrey Kell students.<br>Driven by STEM.</h2>
-          <p>We are a team at Ardrey Kell High School, brought together by our passion for science, technology, engineering, and mathematics. Through collaboration, creativity, and hands-on projects, we explore ideas, build our skills, and turn curiosity into meaningful work.</p><figure class="about-figure"><img class="about-image" src="875b03fc-6dd9-47fd-89ee-5b70505ff561.png" alt="Stratoforge rocket project"><figcaption class="about-caption">Exploring airbrake systems designed to improve rocket flight accuracy and altitude control.</figcaption></figure>
+          <div class="intro-copy">
+            <h2>Ardrey Kell students.<br>Driven by STEM.</h2>
+            <p>We are a team at Ardrey Kell High School, brought together by our passion for science, technology, engineering, and mathematics. Through collaboration, creativity, and hands-on projects, we explore ideas, build our skills, and turn curiosity into meaningful work.</p>
+          </div>
+          <figure class="about-figure">
+            <img class="about-image" src="875b03fc-6dd9-47fd-89ee-5b70505ff561.png" alt="Stratoforge rocket project">
+            <figcaption class="about-caption">Exploring airbrake systems designed to improve rocket flight accuracy and altitude control.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
