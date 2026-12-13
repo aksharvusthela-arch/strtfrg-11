@@ -28,6 +28,19 @@
     section.content{padding:110px max(7vw,24px);background:#d9dde2;color:#17202b}.section-inner{max-width:1180px;margin:auto}.kicker{font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:#315d9b}.intro{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-top:22px}.intro-copy{text-align:center}.intro h2{font:800 clamp(36px,5vw,66px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:0 0 28px}.intro p{font-size:clamp(17px,1.35vw,21px);line-height:1.8;color:#46515e;margin:0 auto;max-width:620px}.about-figure{margin:0}.about-image{width:100%;height:340px;object-fit:cover;display:block;border-radius:4px;box-shadow:0 18px 40px rgba(22,34,49,.16)}.about-caption{margin:16px 0 0;color:#46515e;font-size:15px;line-height:1.6}
     .band{padding:110px max(7vw,24px);background:#212529;color:white;text-align:center}.band-inner{max-width:1180px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px}.band h2{font:800 clamp(42px,5vw,66px)/1.05 Arial,Helvetica,sans-serif;letter-spacing:-.04em;margin:0}.band p{color:#f0f2f4;font-size:clamp(19px,2vw,27px);line-height:1.65;max-width:1100px;margin:38px auto 0}.band-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.band-actions .pill{background:#0b3470;color:white;border-radius:9px;padding:24px 48px;font-size:clamp(17px,1.8vw,25px);font-style:italic;font-weight:500;letter-spacing:.02em;text-transform:none}.band-actions .pill:hover{background:#174987}.band-actions .pill.secondary{background:rgba(255,255,255,.1);color:white;border:1px solid rgba(255,255,255,.45)}.community-links{display:flex;gap:20px;flex-wrap:wrap}.community-links a{color:#d5e2f3;font-weight:700}.community-links a:hover{color:white;text-decoration:underline}
     footer{padding:32px max(7vw,24px);background:#050c16;color:#aeb9c8}.footer-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px}.footer-logo{width:132px;height:38px;object-fit:contain;object-position:left center;filter:grayscale(1) brightness(0) invert(1)}
+    .about-team{padding:110px max(7vw,24px);background:#212529;color:#f7f9fc}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+    .about-team h2,.purpose h2{font:800 clamp(36px,5vw,64px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:0 0 26px}
+    .about-team p{font-size:clamp(17px,1.35vw,21px);line-height:1.8;color:#d0d7e0;margin:0}
+    .about-team .kicker{color:#9dbce8;margin-bottom:18px}
+    .placeholder-photo{width:100%;height:390px;display:block;object-fit:cover;border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.24)}
+    .purpose{padding:100px max(7vw,24px);background:#d9dde2;color:#17202b}
+    .purpose-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:32px}
+    .purpose-card{padding:42px;background:#f5f6f7;border:1px solid rgba(23,32,43,.1);min-height:220px}
+    .purpose-card h3{font:800 clamp(27px,3vw,38px)/1.1 Arial,Helvetica,sans-serif;letter-spacing:-.04em;margin:0 0 18px}
+    .purpose-card p{font-size:17px;line-height:1.8;color:#46515e;margin:0}
+    .purpose-photo{width:100%;height:260px;object-fit:cover;display:block;margin-top:30px}
+    @media(max-width:680px){.about-grid,.purpose-grid{grid-template-columns:1fr}.about-team,.purpose{padding:76px 24px}.placeholder-photo{height:280px}.purpose-card{padding:30px}}
     @media(max-width:900px){.navlinks{gap:16px}.actions .pill:first-child{display:none}.nav{padding:18px 24px}.intro{grid-template-columns:1fr;gap:24px}}
     @media(max-width:680px){.menu{display:block}.navlinks{display:none;position:absolute;top:80px;left:16px;right:16px;padding:22px;background:rgba(5,13,25,.96);border:1px solid var(--line);border-radius:12px;flex-direction:column;align-items:flex-start;gap:22px;backdrop-filter:blur(16px)}.navlinks.open{display:flex}.actions{display:none}.brand img{width:130px}.hero::after{background:linear-gradient(0deg,rgba(3,10,20,.7),rgba(3,10,20,.28))}.band-inner,.footer-inner{align-items:flex-start;flex-direction:column}.hero-copy{padding-top:120px}.tagline{margin-top:22px}.hero-cta{margin-top:32px}}
   </style>
@@ -50,18 +63,27 @@
       </div>
     </section>
 
-    <section class="content" id="about">
-      <div class="section-inner">
-        <div class="intro" id="projects">
-          <div class="intro-copy">
-            <h2>Ardrey Kell students.<br>Driven by STEM.</h2>
-            <p>We are a team at Ardrey Kell High School, brought together by our passion for science, technology, engineering, and mathematics. Through collaboration, creativity, and hands-on projects, we explore ideas, build our skills, and turn curiosity into meaningful work.</p>
-          </div>
-          <figure class="about-figure">
-            <img class="about-image" src="875b03fc-6dd9-47fd-89ee-5b70505ff561.png" alt="Stratoforge rocket project">
-            <figcaption class="about-caption">Exploring airbrake systems designed to improve rocket flight accuracy and altitude control.</figcaption>
-          </figure>
+    <section class="about-team" id="about">
+      <div class="section-inner"><div class="about-grid">
+        <div><div class="kicker">ABOUT STRATOFORGE</div>
+          <h2>Building rockets.<br>Building a team.</h2>
+          <p>StratoForge is a student-led rocketry team dedicated to competing in the American Rocketry Challenge (ARC). Our team brings together students from diverse backgrounds, united under a shared purpose. Through this journey, we gain hands-on experience in aerospace engineering, teamwork, and problem-solving, while inspiring the next generation of innovators.</p>
         </div>
+        <figure class="about-figure">
+          <img class="placeholder-photo" src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=1400&q=85" alt="Placeholder photograph of a rocket launch">
+          <figcaption class="about-caption" style="color:#c4ccd7">StratoForge — student rocketry and aerospace engineering.</figcaption>
+        </figure>
+      </div></div>
+    </section>
+    <section class="purpose" aria-label="Our mission and vision">
+      <div class="section-inner">
+        <div class="kicker">WHAT DRIVES US</div>
+        <h2 style="font:800 clamp(36px,5vw,64px)/1.04 Arial,Helvetica,sans-serif;letter-spacing:-.055em;margin:18px 0 0">Purpose beyond the launch.</h2>
+        <div class="purpose-grid">
+          <article class="purpose-card"><h3>OUR MISSION</h3><p>To design, build, and successfully launch competitive rockets while fostering unity in our community.</p></article>
+          <article class="purpose-card"><h3>OUR VISION</h3><p>To become a nationally recognized team in rocketry competitions.</p></article>
+        </div>
+        <img class="purpose-photo" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=85" alt="Placeholder image representing aerospace technology and exploration">
       </div>
     </section>
 
